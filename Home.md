@@ -2,10 +2,12 @@
 ### 당신의 이야기를 잇는, 밤하늘 별자리 다이어리
 
 ## 📍 규칙
-- [팀 그라운드 룰](https://byeolsoop.notion.site/Ground-Rule-4cd18249ce634cb0a24c7d255012a76c?pvs=4)
+- [Ground-Rule](https://github.com/boostcampwm2023/web08-ByeolSoop/wiki/%EA%B7%9C%EC%B9%99-%7C-Ground-Rule)
+- [개발 규칙](https://github.com/boostcampwm2023/web08-ByeolSoop/wiki/%EA%B7%9C%EC%B9%99-%7C-%EA%B0%9C%EB%B0%9C-%EA%B7%9C%EC%B9%99)
 
 ## 🗂️ 문서
 - [노션 메인 페이지](https://byeolsoop.notion.site/6ee66b92d165412e9954c35d223cfab4?pvs=4)
+- [제품 백로그](https://github.com/boostcampwm2023/web08-ByeolSoop/wiki/%EB%AC%B8%EC%84%9C-%7C-%EC%A0%9C%ED%92%88-%EB%B0%B1%EB%A1%9C%EA%B7%B8)
 
 ## 👥 팀원 소개
 |<img src="https://github.com/dmson1218.png" width="100">|<img src="https://github.com/dbwhdtjr0457.png" width=100>|<img src="https://github.com/JoonSoo-Kim.png" width=100>|<img src="https://github.com/mingxoxo.png" width="100">|
