@@ -9,6 +9,7 @@
 ## 🗂️ 문서
 - [노션 메인 페이지](https://byeolsoop.notion.site/6ee66b92d165412e9954c35d223cfab4?pvs=4)
 - [제품 백로그](문서-|-제품-백로그)
+- [스프린트 백로그](https://byeolsoop.notion.site/f7ad6922c6964ecd9cffc06ef540f914?pvs=4)
 
 ## 🧭 스프린트 계획
 - [1주차](스프린트-계획-|-1주차)
